@@ -1,0 +1,16 @@
+* {
+  box-sizing: border-box;
+  margin: 4;
+  padding: 4;
+  font-family: Arial, sans-serif;
+}
+table{
+    background-color: rgb(141, 175, 145);
+    box-sizing: content-box;
+}
+caption{background-color: blueviolet;}
+th{background-color: red;}
+.lab{background-color: aquamarine;}
+.break{
+  background-color: greenyellow;
+}
