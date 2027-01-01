@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 7 - Navigation Menu</title>
+    <!-- Linking external CSS file -->
+    <link rel="stylesheet" href="exp7.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Block Header with Inline Span -->
+        <header>
+            My <span class="highlight-inline">Website</span> Navigation
+        </header>
+
+        <!-- Navigation Menus -->
+        <nav>
+            <!-- Row 1: Using display: inline-block -->
+            <div class="nav-row-1">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Services</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <!-- Row 2: Using float: left -->
+            <div class="nav-row-2">
+                <a href="#">Dashboard</a>
+                <a href="#">Profile</a>
+                <a href="#">Messages</a>
+                <a href="#">Logout</a>
+            </div>
+
+            <!-- Clear property to contain floated elements inside the border -->
+            <div class="clear-fix"></div>
+        </nav>
+    </div>
+
+</body>
+</html>
