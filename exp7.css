@@ -1,0 +1,61 @@
+/* Outer container box matching the output preview */
+.container {
+    border: 1px solid #333;
+    width: 90%;
+    margin: 20px auto;
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* 1. BLOCK: Full-width header section */
+header {
+    display: block;
+    background-color: #d3d3d3;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 18px;
+}
+
+/* 2. INLINE: Text element styled within a single line */
+.highlight-inline {
+    display: inline;
+    color: #a52a2a;
+}
+
+/* Navigation wrapper */
+nav {
+    padding: 15px 10px 25px 10px;
+    background-color: #ffffff;
+}
+
+/* 3. INLINE-BLOCK: Horizontal menu items keeping block features (padding/margin) */
+.nav-row-1 a {
+    display: inline-block;
+    background-color: #add8e6; /* Light blue */
+    color: #000080;
+    text-decoration: none;
+    padding: 6px 10px;
+    margin-right: 5px;
+    margin-bottom: 10px;
+}
+
+/* 4. FLOAT: Arranging second row of navigation links side-by-side */
+.nav-row-2 a {
+    float: left;
+    background-color: #90ee90; /* Light green */
+    color: #000080;
+    text-decoration: none;
+    padding: 6px 10px;
+    margin-right: 6px;
+}
+
+/* Hover effect for links */
+nav a:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+/* 5. CLEAR: Prevents layout collapse and content overlap after floated elements */
+.clear-fix {
+    clear: both;
+}
+
